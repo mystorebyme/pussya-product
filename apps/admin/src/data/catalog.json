@@ -5,14 +5,14 @@
   "cdn": "https://cdn.shopify.com/s/files/1/0738/8345/1696/",
   "currency": "INR",
   "moneyUnit": "paise",
-  "builtAt": "2026-12-02T16:19:05.765Z",
+  "builtAt": "2026-12-03T20:39:07.474Z",
   "snapshotAt": "2026-10-24T06:51:35.543Z",
-  "productCount": 443,
+  "productCount": 442,
   "liveProductCount": 287,
-  "extraProductCount": 156,
-  "listedProductCount": 384,
+  "extraProductCount": 155,
+  "listedProductCount": 383,
   "colourGroupCount": 43,
-  "imageCount": 2876
+  "imageCount": 2872
  },
  "collections": [
   {
@@ -21,7 +21,7 @@
    "subtitle": "Freshly dropped festive favourites",
    "image": "https://cdn.shopify.com/s/files/1/0738/8345/1696/files/DSC08096_JPG.jpg",
    "sortOrder": 1,
-   "productCount": 358
+   "productCount": 357
   },
   {
    "handle": "party-wear-gown",
@@ -93,7 +93,7 @@
    "subtitle": "",
    "image": "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6210722319081085181_y.jpg",
    "sortOrder": 100,
-   "productCount": 31
+   "productCount": 30
   },
   {
    "handle": "suit-set-gown",
@@ -101,7 +101,7 @@
    "subtitle": "",
    "image": "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/IMG_2191.jpg",
    "sortOrder": 101,
-   "productCount": 99
+   "productCount": 98
   }
  ],
  "colourGroups": {
@@ -33722,96 +33722,6 @@
    "inStock": true,
    "featured": false,
    "publishedAt": "2025-05-17T21:28:53+05:30"
-  },
-  {
-   "handle": "black-havy-rayon-royal-elegant-anarkali-suit-set",
-   "sourceHandle": "black-havy-rayon-royal-elegant-anarkali-suit-set",
-   "title": "Black Heavy Rayon Royal Elegant Anarkali Suit Set",
-   "price": 59900,
-   "compareAtPrice": 199667,
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/IMG_6530.webp",
-    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/IMG_6527.webp",
-    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/IMG_6525.webp",
-    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/IMG_6528.webp"
-   ],
-   "collections": [
-    "best-seller",
-    "new-arrivals",
-    "suit-set-gown"
-   ],
-   "category": "anarkali",
-   "productType": "Anarkali suit",
-   "fabric": "Cotton",
-   "color": "Black",
-   "sizes": [
-    "XS [34]",
-    "S [36]",
-    "M [38]",
-    "L [40]",
-    "XL [42]",
-    "2XL [44]",
-    "3XL [46]"
-   ],
-   "sizePricing": {
-    "XS [34]": {
-     "price": 59900,
-     "compareAtPrice": 199667,
-     "available": true
-    },
-    "S [36]": {
-     "price": 59900,
-     "compareAtPrice": 199667,
-     "available": true
-    },
-    "M [38]": {
-     "price": 59900,
-     "compareAtPrice": 199667,
-     "available": true
-    },
-    "L [40]": {
-     "price": 59900,
-     "compareAtPrice": 199667,
-     "available": true
-    },
-    "XL [42]": {
-     "price": 59900,
-     "compareAtPrice": 199667,
-     "available": true
-    },
-    "2XL [44]": {
-     "price": 59900,
-     "compareAtPrice": 199667,
-     "available": true
-    },
-    "3XL [46]": {
-     "price": 59900,
-     "compareAtPrice": 199667,
-     "available": true
-    }
-   },
-   "details": [
-    "Top:",
-    "Fabric: Rayon Cotton With Heavy 3/5mm Sequins &amp; Zari Thread Embroidered Work",
-    "Length: 50-52”",
-    "Front Neck : 7 Inches",
-    "Back Neck : 10 Inches",
-    "Lining: Micro Cotton (full Inner Top To Bottom)",
-    "Sleeves: Full Sleeves [21inches]",
-    "Pants:",
-    "Fabric : Micro Cotton Heavy Moti Lass Work",
-    "Length : 38",
-    "Dupatta: Faux Blooming With Heavy 3/5mm Sequins &amp; Zari Thread Embroidered Work",
-    "Length –2.25"
-   ],
-   "description": "Top: Fabric: Rayon Cotton With Heavy 3/5mm Sequins &amp; Zari Thread Embroidered Work Length: 50-52” Front Neck : 7 Inches Back Neck : 10 Inches Lining: Micro Cotton (full Inner Top To Bottom) Sleeves: Full Sleeves [21inches] Pants: Fabric : Micro Cotton Heavy Moti Lass Work Length : 38 Dupatta: Faux Blooming With Heavy 3/5mm Sequins &amp; Zari Thread Embroidered Work Length –2.25",
-   "descriptionHtml": "<p><strong>Top:</strong> <br>Fabric: Rayon Cotton With Heavy 3/5mm Sequins &amp;amp; Zari Thread Embroidered Work<br>Length: 50-52”<br>Front Neck : 7 Inches<br>Back Neck : 10 Inches<br>Lining: Micro Cotton (full Inner Top To Bottom)<br>Sleeves: Full Sleeves [21inches]</p>\n<p><strong>Pants:</strong><br>Fabric : Micro Cotton Heavy Moti Lass Work<br>Length : 38</p>\n<p><strong>Dupatta:</strong> Faux Blooming With Heavy 3/5mm Sequins &amp;amp; Zari Thread Embroidered Work<br>Length –2.25</p>",
-   "source": "extra",
-   "rating": 0,
-   "reviewCount": 0,
-   "inStock": true,
-   "featured": false,
-   "publishedAt": "2025-05-17T21:25:08+05:30"
   },
   {
    "handle": "aditi-rayon-cotton-black-anarkali-suit-set",
