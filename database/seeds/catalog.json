@@ -5,14 +5,14 @@
   "cdn": "https://cdn.shopify.com/s/files/1/0738/8345/1696/",
   "currency": "INR",
   "moneyUnit": "paise",
-  "builtAt": "2026-12-09T04:58:07.056Z",
+  "builtAt": "2026-12-10T08:57:48.835Z",
   "snapshotAt": "2026-10-24T06:51:35.543Z",
-  "productCount": 442,
+  "productCount": 444,
   "liveProductCount": 287,
-  "extraProductCount": 155,
-  "listedProductCount": 383,
+  "extraProductCount": 157,
+  "listedProductCount": 385,
   "colourGroupCount": 43,
-  "imageCount": 2872
+  "imageCount": 2882
  },
  "collections": [
   {
@@ -21,7 +21,7 @@
    "subtitle": "Freshly dropped festive favourites",
    "image": "https://cdn.shopify.com/s/files/1/0738/8345/1696/files/DSC08096_JPG.jpg",
    "sortOrder": 1,
-   "productCount": 357
+   "productCount": 359
   },
   {
    "handle": "party-wear-gown",
@@ -91,17 +91,17 @@
    "handle": "best-seller",
    "title": "BEST SELLING",
    "subtitle": "",
-   "image": "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6210722319081085181_y.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6107228394819884512_y.jpg",
    "sortOrder": 100,
-   "productCount": 30
+   "productCount": 31
   },
   {
    "handle": "suit-set-gown",
    "title": "SUIT SET & GOWN",
    "subtitle": "",
-   "image": "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/IMG_2191.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6210722319081085181_y.jpg",
    "sortOrder": 101,
-   "productCount": 98
+   "productCount": 100
   }
  ],
  "colourGroups": {
@@ -31200,6 +31200,63 @@
    "publishedAt": "2023-03-21T13:17:47-04:00"
   },
   {
+   "handle": "pure-original-crepe-heavy-position-print-embroidered-suit-set",
+   "sourceHandle": "pure-original-crepe-heavy-position-print-embroidered-suit-set",
+   "title": "PURE ORIGINAL Crepe – Heavy Position Print Embroidered Suit Set",
+   "price": 49900,
+   "compareAtPrice": 124750,
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6107228394819884512_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6107228394819884513_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6107228394819884514_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6107228394819884515_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6107228394819884516_y.jpg"
+   ],
+   "collections": [
+    "best-seller",
+    "new-arrivals",
+    "suit-set-gown"
+   ],
+   "category": "printed",
+   "productType": null,
+   "fabric": "Cotton",
+   "color": "As Shown",
+   "sizes": [
+    "Free Size"
+   ],
+   "sizePricing": {
+    "Free Size": {
+     "price": 49900,
+     "compareAtPrice": 124750,
+     "available": true
+    }
+   },
+   "details": [
+    "GOWN:",
+    "FABRIC & WORK: Pure Original Crepe With Heavy position Embroidered Work",
+    "SIZE: ,XS(34''),S(36''), M(38''),L(40''),XL(42''),XXL(44''),3XL(46'')",
+    "(34''),S(36''), M(38''),L(40''),XL(42''),XXL(44''),3XL(46'')",
+    "LINING: Cotton (Full Inner Top To Bottom)",
+    "Neck: Front – 7” | Back Neck – 9”",
+    "Length: 47 to 49",
+    "SLEEVE: 3/4 (16 inch) Bell With Flared sleeves",
+    "Palazzo: Fabric – Pure Original Crepe",
+    "• Length: 38 to 40 inches",
+    "DUPATTA:",
+    "FABRIC: Pure Original Crepe Embroidered Lace Border Work",
+    "Length: 2.30 MTR",
+    "PACKAGE CONTAIN: Gown-1,Dupatta-1,Palazzo-1"
+   ],
+   "description": "GOWN: FABRIC & WORK: Pure Original Crepe With Heavy position Embroidered Work SIZE: ,XS(34''),S(36''), M(38''),L(40''),XL(42''),XXL(44''),3XL(46'') (34''),S(36''), M(38''),L(40''),XL(42''),XXL(44''),3XL(46'') LINING: Cotton (Full Inner Top To Bottom) Neck: Front – 7” | Back Neck – 9” Length: 47 to 49 SLEEVE: 3/4 (16 inch) Bell With Flared sleeves Palazzo: Fabric – Pure Original Crepe • Length: 38 ",
+   "descriptionHtml": "<p><span> GOWN: <br>FABRIC &amp; WORK: Pure Original Crepe With Heavy position Embroidered Work<br>SIZE: ,XS(34''),S(36''), M(38''),L(40''),XL(42''),XXL(44''),3XL(46'')<br>(34''),S(36''), M(38''),L(40''),XL(42''),XXL(44''),3XL(46'')<br>LINING: Cotton (Full Inner Top To Bottom)<br> Neck: Front – 7” | Back Neck – 9”<br>Length: 47 to 49<br>SLEEVE: 3/4 (16 inch) Bell With Flared sleeves <br>Palazzo: Fabric – Pure Original Crepe <br>• Length: 38 to 40 inches <br>DUPATTA: <br>FABRIC: Pure Original Crepe Embroidered Lace Border Work <br>Length: 2.30 MTR<br>PACKAGE CONTAIN: Gown-1,Dupatta-1,Palazzo-1<br></span></p>",
+   "source": "extra",
+   "rating": 0,
+   "reviewCount": 0,
+   "inStock": true,
+   "featured": false,
+   "publishedAt": "2026-12-09T12:21:36+05:30"
+  },
+  {
    "handle": "classic-pink-anarkali-suit-set-15408494084228",
    "sourceHandle": "classic-pink-anarkali-suit-set",
    "title": "Classic Pink Anarkali Suit Set",
@@ -35970,6 +36027,62 @@
    "inStock": true,
    "featured": false,
    "publishedAt": "2026-08-24T13:54:45+05:30"
+  },
+  {
+   "handle": "premiumcrop-top-lengha-set",
+   "sourceHandle": "premiumcrop-top-lengha-set",
+   "title": "PremiumCrop Top Lengha Set",
+   "price": 64900,
+   "compareAtPrice": 216333,
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6109181823255516334_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6109181823255516335_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6109181823255516332_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6109181823255516333_y.jpg",
+    "https://cdn.shopify.com/s/files/1/0343/4558/2724/files/photo_6109181823255516331_y.jpg"
+   ],
+   "collections": [
+    "new-arrivals",
+    "suit-set-gown"
+   ],
+   "category": "other",
+   "productType": null,
+   "fabric": "Chinon Silk",
+   "color": "As Shown",
+   "sizes": [
+    "Free Size"
+   ],
+   "sizePricing": {
+    "Free Size": {
+     "price": 64900,
+     "compareAtPrice": 216333,
+     "available": true
+    }
+   },
+   "details": [
+    "olors: Red & Rani Pink & Orange",
+    "Top : Lenth: 32",
+    "Fabric & Work: Chinon Silk With 3/9mm Sequins Zari Embroidered work With Lass Work",
+    "Lining: Cotton (Full Inner – Top to Bottom)",
+    "Sleeves: Sleeves Lass",
+    "Lengha DETAILS:Rani Pink (Faux Blooming) Orange(Chinon)",
+    "3/9mm Sequins Zari Embroidered work With Lass Work",
+    "Lining: Cotton",
+    "Stitching: Fully Stitched",
+    "Sizes:",
+    "• XS [34] S [36] M [38] L [40] XL [42] 2XL [44] 3XL [46]",
+    "DUPATTA DETAILS:",
+    "Fabric: Chinon With Digital print And Zari Embroidered Heavy Lass work",
+    "Length: 2.25 Meter"
+   ],
+   "description": "olors: Red & Rani Pink & Orange Top : Lenth: 32 Fabric & Work: Chinon Silk With 3/9mm Sequins Zari Embroidered work With Lass Work Lining: Cotton (Full Inner – Top to Bottom) Sleeves: Sleeves Lass Lengha DETAILS:Rani Pink (Faux Blooming) Orange(Chinon) 3/9mm Sequins Zari Embroidered work With Lass Work Lining: Cotton Stitching: Fully Stitched Sizes: • XS [34] S [36] M [38] L [40] XL [42] 2XL [44] ",
+   "descriptionHtml": "<p><span>olors: Red &amp; Rani Pink &amp; Orange<br> Top : Lenth: 32<br>Fabric &amp; Work: Chinon Silk With 3/9mm Sequins Zari Embroidered work With Lass Work<br>Lining: Cotton (Full Inner – Top to Bottom)<br>Sleeves: Sleeves Lass<br>Lengha DETAILS:Rani Pink (Faux Blooming) Orange(Chinon)<br>3/9mm Sequins Zari Embroidered work With Lass Work<br>Lining: Cotton<br>Stitching: Fully Stitched<br> Sizes:<br>• XS [34] S [36] M [38] L [40] XL [42] 2XL [44] 3XL [46]<br> DUPATTA DETAILS:<br>Fabric: Chinon With Digital print And Zari Embroidered Heavy Lass work<br>Length: 2.25 Meter<br> Package Contains:<br> Top – 1<br> Lengha – 1<br> Dupatta – 1<br> Approx Weight: 1 KG</span></p>",
+   "source": "extra",
+   "rating": 0,
+   "reviewCount": 0,
+   "inStock": true,
+   "featured": false,
+   "publishedAt": "2026-12-09T12:14:54+05:30"
   },
   {
    "handle": "peacock-design-heavy-traditional-crop-top-with-shrug",
