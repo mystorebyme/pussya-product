@@ -50,7 +50,7 @@
   "/apps/trustoo/api/v1/reviews/add_review_via_shopify → fetch failed",
   "/apps/trustoo/api/v1/reviews/collect_event → fetch failed"
  ],
- "at": "2026-12-10T09:17:18.103Z",
+ "at": "2026-12-11T10:50:02.376Z",
  "endpointNames": [
   "collect",
   "get_product_list",
